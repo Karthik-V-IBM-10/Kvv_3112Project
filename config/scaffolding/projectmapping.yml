@@ -1,0 +1,27 @@
+version: "1.0"
+projectName: Kvv_3112Project
+runtimes:
+- runtimeAlias: Cloud Designtime
+  assets:
+  - name: siqa Workflow
+    type: workflow
+    uid: fl7a717cf19c1c4fbd8731c97fa6c96352
+    stepId: a0
+    reference: DADA_ExtendedProperty:maxToStringLength
+  - name: siqa Workflow
+    type: workflow
+    uid: fl7a717cf19c1c4fbd8731c97fa6c96352
+    stepId: a2
+    reference: project.kvv_3112.integrations:refdaf
+- runtimeAlias: kvv_3112
+  assets:
+  - name: siqa Workflow
+    type: workflow
+    uid: fl7a717cf19c1c4fbd8731c97fa6c96352
+    stepId: a1
+    reference: DADA_ExtendedProperty:maxToStringLength
+  - name: siqa Workflow
+    type: workflow
+    uid: fl7a717cf19c1c4fbd8731c97fa6c96352
+    stepId: a3
+    reference: project.kvv_3112.integrations:refdaf
