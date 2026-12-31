@@ -41,9 +41,8 @@
   <value name="system_service">no</value>
   <value name="retry_max">0</value>
   <value name="retry_interval">0</value>
-  <record name="node_hints" javaclass="com.wm.util.Values">    <value name="createdBy">Karthik.V10@ibm.com</value>
-    <value name="createdDate">1798700091390</value>
-    <value name="lastModifiedDate">2026-12-31T06:54:51.390651438Z</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">    <value name="lastModifiedBy">Karthik.V10@ibm.com</value>
+    <value name="lastModifiedDate">2026-12-31T06:55:57.651689623Z</value>
     <value name="displayName">JMS_JNDI_SSL</value>
     <value name="description"></value>
     <record name="stepNodeHints" javaclass="com.wm.util.Values">      <record name="/0" javaclass="com.wm.util.Values">        <null name="name"/>
@@ -66,13 +65,17 @@
         <value name="nodePathNew">0</value>
         <number name="nodeIndex" type="Long">0</number>
         <number name="lineNumberForDebug" type="Long">1</number>
+        <Boolean name="serviceReferenceResolved">true</Boolean>
+        <value name="nodePathForDebug">0</value>
+        <record name="selectedRuntime" javaclass="com.wm.util.Values">          <value name="agentName">LOCAL</value>
+          <value name="displayName">LOCAL</value>
+          <value name="agentGroup">default</value>
+          <value name="executionPlaneType">local</value>
+        </record>
+        <Boolean name="xmlMapsetSupported">true</Boolean>
       </record>
     </record>
     <value name="modifiedBy">Karthik.V10@ibm.com</value>
-    <record name="edgeServer" javaclass="com.wm.util.Values">      <value name="group">Default</value>
-      <value name="id">default</value>
-      <value name="name">Cloud Execution</value>
-    </record>
   </record>
   <value name="svc_in_validator_options">none</value>
   <value name="svc_out_validator_options">none</value>
