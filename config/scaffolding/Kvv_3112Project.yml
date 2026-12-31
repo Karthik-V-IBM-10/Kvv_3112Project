@@ -8,12 +8,29 @@ packages:
   gitUsername: Karthik-V-IBM-10
   gitBranch: main
 - name: JMS2waySSL
+  version: "1.0"
   gitServerName: kvv_shared
   gitUrl: https://github.com/prabhakarsag
   gitUsername: Karthik-V-IBM-10
   gitBranch: main
 services:
+- serviceName: project.kvv_3112.integrations:JMS_JNDI_SSL
+  packages:
+  - name: Kvv_3112Project
+    version: "1.0"
+  - name: JMS2waySSL
+    version: "1.0"
+- serviceName: jms2wayssl_publisher:jms2wayssl_publisher
+  packages:
+  - name: JMS2waySSL
+    version: "1.0"
+- serviceName: pub.jms:send
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1406
 - serviceName: project.kvv_3112.streaming.connections:EmbeddedMessaging
   packages:
   - name: Kvv_3112Project
+    version: "1.0"
+  - name: JMS2waySSL
     version: "1.0"
