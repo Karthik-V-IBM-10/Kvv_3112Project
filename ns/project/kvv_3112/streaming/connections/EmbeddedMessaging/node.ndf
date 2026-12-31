@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Values version="2.0">
+  <value name="node_type">connectorAccount</value>
+  <value name="node_subtype">streamingAccount</value>
+  <value name="node_nsName">project.kvv_3112.streaming.connections:EmbeddedMessaging</value>
+  <value name="node_pkg">Kvv_3112Project</value>
+  <value name="is_public">false</value>
+  <value name="assetId">Kvv_3112Project.project.kvv_3112.streaming.connections:EmbeddedMessaging</value>
+  <value name="connectionName">EmbeddedMessaging</value>
+  <value name="description">This is the default embedded messaging account</value>
+  <value name="providerURI">nhp://stage00-prod283326-um-0.int-prod283326.svc.cluster.local:9000/</value>
+  <value name="clientId">EMca96c5d139b7423ea27107942293dde3</value>
+  <value name="securityProtocol"></value>
+  <value name="keystoreAlias"></value>
+  <value name="keystoreKeyAlias"></value>
+  <value name="truststoreAlias"></value>
+  <value name="additionalProperties">streaming.connection.factory=embeddedMessaging</value>
+  <record name="node_hints" javaclass="com.wm.util.Values">    <value name="createdBy">Karthik.V10@ibm.com</value>
+    <value name="modifiedBy">Karthik.V10@ibm.com</value>
+    <value name="createdDate">2026-12-31T06:49:50.555932862Z</value>
+    <value name="lastModifiedDate">2026-12-31T06:49:50.555932862Z</value>
+  </record>
+</Values>
