@@ -7,3 +7,13 @@ packages:
   gitUrl: https://github.com/Karthik-V-IBM-10
   gitUsername: Karthik-V-IBM-10
   gitBranch: main
+- name: JMS2waySSL
+  gitServerName: kvv_shared
+  gitUrl: https://github.com/prabhakarsag
+  gitUsername: Karthik-V-IBM-10
+  gitBranch: main
+services:
+- serviceName: project.kvv_3112.streaming.connections:EmbeddedMessaging
+  packages:
+  - name: Kvv_3112Project
+    version: "1.0"
